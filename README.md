@@ -18,3 +18,6 @@ To master debugging.
 To work with lower percentage of AI and more percentage of human efforts.
 
 That's it! See you at the end! CIAO!
+
+
+heyyyy! Started learning on Udemy, learning HTML, JV script and CSS. actually started learning on Sunday, 28th November 2026. i had actually advanced in the learning to some extent but because of the new learning community, I started afresh. I’m working with the lessons schedule and it’s going great so far! Realizing that this is going to be a really fun way to learn HTML, CSS and JavaScript. let’s gooooo!
